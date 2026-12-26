@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09090b">
+<title>Football AI Picks & Booking Codes</title>
+<style>
+:root{color-scheme:dark;--bg:#09090b;--card:#141417;--line:#27272a;--g:#22c55e;--a:#f59e0b;--b:#60a5fa;--r:#f87171;--t:#fafafa;--m:#a1a1aa}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--t);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.wrap{max-width:560px;margin:auto;padding:0 14px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+h1{font-size:20px;font-weight:800;letter-spacing:-.02em;padding:12px 0 8px}
+.tabs,nav div{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tabs{padding-bottom:10px}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;transition:transform .1s}
+button:active,a:active{transform:scale(.96)}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.tab{background:none;border:1px solid var(--line);border-radius:10px;padding:9px 2px;color:var(--m);font-weight:600;font-size:13px}
+.tab.on{background:var(--t);border-color:var(--t);color:var(--bg)}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:5;background:var(--card);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
+nav .tab{padding:13px 2px}
+.hero{display:flex;align-items:center;gap:12px;background:var(--g);color:#04210f;border-radius:14px;padding:16px;margin:14px 0;font-weight:800;font-size:16px}
+.hero svg{flex:none;width:34px;height:34px;fill:currentColor}
+.hero small{display:block;font-weight:500;font-size:12px}
+.demo{border:1px dashed var(--a);color:var(--a);border-radius:10px;padding:9px 12px;font-size:13px;margin-bottom:12px}
+.pills{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.pill{flex:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:13px}
+.pill.on{border-color:var(--g);color:var(--g)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.muted{color:var(--m);font-size:12.5px}
+.badge{font-size:11px;font-weight:700;border:1px solid;border-radius:6px;padding:2px 7px;color:var(--c,var(--m));white-space:nowrap}
+.teams{font-size:18px;font-weight:700;margin:10px 0}
+.pick{font-weight:700;color:var(--c)}
+.bar{height:6px;background:var(--line);border-radius:9px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--c)}
+summary{cursor:pointer;font-weight:600;font-size:13px;padding:8px 0 2px;color:var(--m)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13px;margin:8px 0}
+dt{color:var(--m)}
+.slip{border-top:3px solid var(--c)}
+.big{font-size:32px;font-weight:800;color:var(--c);font-variant-numeric:tabular-nums}
+.book{border-top:1px solid var(--line);padding:10px 0 2px;margin-top:8px}
+code{font:700 17px ui-monospace,Menlo,monospace;letter-spacing:.06em;overflow-wrap:anywhere}
+.copy{background:var(--c);color:#09090b;border:0;border-radius:9px;padding:10px 18px;font-weight:800}
+.load{display:inline-block;color:var(--m);font-size:13px;text-decoration:underline;padding:8px 0}
+.vip{display:block;text-align:center;border-color:var(--a)}
+.win{--c:var(--g)}.loss{--c:var(--r)}.void{--c:var(--m)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+h2{font-size:16px;margin:8px 0 10px}
+#toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--t);color:var(--bg);font-weight:700;padding:11px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9;white-space:nowrap}
+#toast.show{opacity:1}
+footer{text-align:center;color:var(--m);font-size:12px;padding:18px 0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1 id="brand"></h1>
+  <div class="tabs"></div>
+</div></header>
+
+<main class="wrap">
+  <a class="hero" id="hero" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.6 19.8c-.2 1.1-.9 1.4-1.8.9l-5-3.700-2.400 2.300c-.3.300-.500.500-1 .500l.4-5.100 9.300-8.400c.4-.4-.1-.6-.6-.2L6 13.300 1.100 11.800c-1.100-.300-1.100-1.100.2-1.600L20.500 2.800c.900-.300 1.700.2 1.400 1.500z"/></svg>
+    <span>Join Free Telegram for Live Alerts<small>Tap to open the channel</small></span>
+  </a>
+  <p class="demo" id="demo">Demo data. These fixtures, stats, codes and results are examples only. Do not bet on them.</p>
+
+  <section id="picks">
+    <div class="pills" id="pills"></div>
+    <p class="muted" id="date" style="margin-bottom:10px"></p>
+    <div id="matches"></div>
+  </section>
+  <section id="codes" hidden></section>
+  <section id="record" hidden></section>
+
+  <footer>18+ Only. AI predictions are statistical estimates, not guaranteed wins.<br>Bet only what you can afford to lose. Bookmaker links may be affiliate links.</footer>
+</main>
+
+<nav><div class="wrap" style="width:100%"></div></nav>
+<div id="toast" role="status"></div>
+
+<script>
+/* ============================================================
+   EDIT ONLY THIS BLOCK FOR DAILY UPDATES
+   - Keep the quotes and commas exactly as shown.
+   - Set demo:false ONLY after every sample below is replaced.
+   ============================================================ */
+const CONFIG = {
+  demo: true,
+  brand: "Football AI Picks",
+  date: "Saturday 26 December",
+
+  links: {
+    telegram: "https://t.me/YOUR_CHANNEL",   // free channel
+    vip:      "https://t.me/YOUR_CHANNEL",   // VIP channel or your DM
+    // paste your affiliate links between the quotes
+    SportyBet: "",
+    Bet9ja:    "",
+    BetKing:   ""
+  },
+
+  // top: true = TOP LEAGUE, false = LOWER LEAGUE
+  // conf = confidence %, form = last 5 (latest on the right)
+  matches: [
+    {league:"Premier League", top:true, time:"13:30", home:"Arsenal", away:"Brighton",
+     pick:"Over 1.5 Goals", odds:1.32, conf:84,
+     h2h:"4 of last 5 had 2+ goals", form:"Home WWDWW · Away DWLWD", xg:"2.1 vs 1.1",
+     why:"Arsenal create steadily at home. Brighton's open style raises the chance of at least two goals."},
+    {league:"La Liga", top:true, time:"16:15", home:"Real Sociedad", away:"Villarreal",
+     pick:"BTTS - Yes", odds:1.70, conf:66,
+     h2h:"Both scored in 3 of last 5", form:"Home WDLWD · Away WWLDW", xg:"1.5 vs 1.4",
+     why:"The expected goals are closely matched. Both sides concede enough to leave chances at each end."},
+    {league:"UEFA Champions League", top:true, time:"20:00", home:"Inter", away:"Porto",
+     pick:"Home Win", odds:1.55, conf:71,
+     h2h:"Inter won 2 of last 4", form:"Home WWWDW · Away WLWDL", xg:"1.8 vs 0.9",
+     why:"Inter hold a clear edge in chance quality. Porto's away form has been uneven."},
+    {league:"Championship", top:false, time:"15:00", home:"Norwich", away:"Coventry",
+     pick:"Over 2.5 Goals", odds:1.80, conf:63,
+     h2h:"3+ goals in 4 of last 5", form:"Home LWDWW · Away WDWLW", xg:"1.6 vs 1.5",
+     why:"Recent meetings have been open. Both attacks produce enough to support a high total."},
+    {league:"2. Bundesliga", top:false, time:"12:00", home:"Hertha", away:"Paderborn",
+     pick:"BTTS - Yes", odds:1.57, conf:72,
+     h2h:"Both scored in 4 of last 5", form:"Home DWLWD · Away WWDLW", xg:"1.6 vs 1.3",
+     why:"Both teams attack quickly and allow space. Goals at both ends look likely."},
+    {league:"Eerste Divisie", top:false, time:"19:00", home:"De Graafschap", away:"FC Eindhoven",
+     pick:"Over 1.5 Goals", odds:1.30, conf:86,
+     h2h:"2+ goals in 5 of last 5", form:"Home WWLDW · Away LDWLL", xg:"1.9 vs 1.2",
+     why:"This fixture has produced goals consistently. The home attack adds to the case."},
+    {league:"Serie B", top:false, time:"14:00", home:"Palermo", away:"Modena",
+     pick:"Home or Draw", odds:1.33, conf:79,
+     h2h:"Palermo unbeaten in 3 of last 4", form:"Home WDWWD · Away DLDWL", xg:"1.4 vs 0.9",
+     why:"Palermo's home numbers are stronger. The double chance covers a tight draw."},
+    {league:"Norway 1. Divisjon", top:false, time:"17:00", home:"Start", away:"Raufoss",
+     pick:"Over 2.5 Goals", odds:1.62, conf:68,
+     h2h:"3+ goals in 3 of last 5", form:"Home WWDWL · Away LLWDL", xg:"2.0 vs 1.1",
+     why:"Start generate high-volume chances. Raufoss have struggled to limit them away."}
+  ],
+
+  // one code per bookmaker for each slip
+  slips: [
+    {tier:"safe",  name:"Safe Slip",           range:"2–5 odds",    odds:3.42,  games:4,
+     codes:{SportyBet:"DEMO-SAFE-SB", Bet9ja:"DEMO-SAFE-B9", BetKing:"DEMO-SAFE-BK"}},
+    {tier:"value", name:"Mid-Risk Value Slip", range:"10–25 odds",  odds:17.80, games:7,
+     codes:{SportyBet:"DEMO-MID-SB",  Bet9ja:"DEMO-MID-B9",  BetKing:"DEMO-MID-BK"}},
+    {tier:"max",   name:"Max Slip",            range:"Up to 100 odds", odds:96.50, games:11,
+     codes:{SportyBet:"DEMO-MAX-SB",  Bet9ja:"DEMO-MAX-B9",  BetKing:"DEMO-MAX-BK"}}
+  ],
+
+  // NEWEST FIRST. tier: "safe" | "value" | "max"   result: "W" | "L" | "V" (void)
+  // Win rates and streak are calculated from this list, so keep every loss in.
+  results: [
+    {date:"25 Dec", name:"Safe Slip",   odds:3.10,  tier:"safe",  result:"W"},
+    {date:"25 Dec", name:"Max Slip",    odds:92.00, tier:"max",   result:"L"},
+    {date:"24 Dec", name:"Value Slip",  odds:14.20, tier:"value", result:"W"},
+    {date:"23 Dec", name:"Safe Slip",   odds:2.75,  tier:"safe",  result:"W"},
+    {date:"22 Dec", name:"Value Slip",  odds:19.50, tier:"value", result:"L"},
+    {date:"21 Dec", name:"Safe Slip",   odds:4.05,  tier:"safe",  result:"W"},
+    {date:"20 Dec", name:"Max Slip",    odds:99.00, tier:"max",   result:"L"},
+    {date:"19 Dec", name:"Safe Slip",   odds:3.60,  tier:"safe",  result:"L"}
+  ]
+};
+/* ================= END OF EDITABLE BLOCK ================== */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const L = CONFIG.links;
+const TIERS = {safe:["var(--g)","HIGH CONFIDENCE"], value:["var(--b)","VALUE MIX"], max:["var(--a)","HIGH RISK • LONGSHOT"]};
+const FILTERS = {
+  "All": () => true,
+  "Top Leagues": m => m.top,
+  "Lower Leagues": m => !m.top,
+  "BTTS": m => /btts/i.test(m.pick),
+  "Over 1.5/2.5": m => /over [12]\.5/i.test(m.pick),
+  "Safe (1.30–1.60)": m => m.odds >= 1.3 && m.odds <= 1.6
+};
+
+function matchCard(m){
+  const c = m.conf >= 70 ? "var(--g)" : "var(--a)";
+  return `<article class="card" style="--c:${c}">
+    <div class="row"><span class="muted">${esc(m.league)}, ${esc(m.time)}</span>
+      <span class="badge">${m.top ? "TOP LEAGUE" : "LOWER LEAGUE"}</span></div>
+    <div class="teams">${esc(m.home)} vs ${esc(m.away)}</div>
+    <div class="row"><span class="pick">${esc(m.pick)} @ ${m.odds.toFixed(2)}</span><b>${+m.conf}%</b></div>
+    <div class="bar" role="img" aria-label="Confidence ${+m.conf}%"><i style="width:${+m.conf}%"></i></div>
+    <details><summary>View AI Scan</summary>
+      <dl><dt>H2H</dt><dd>${esc(m.h2h)}</dd><dt>Last 5</dt><dd>${esc(m.form)}</dd><dt>xG edge</dt><dd>${esc(m.xg)}</dd></dl>
+      <p>${esc(m.why)}</p></details></article>`;
+}
+function showMatches(f){
+  const list = CONFIG.matches.filter(FILTERS[f]);
+  $("#matches").innerHTML = list.map(matchCard).join("") || `<p class="card muted">No picks here today. Tap "All" to see every match.</p>`;
+  document.querySelectorAll(".pill").forEach(p => {
+    p.classList.toggle("on", p.textContent === f);
+    p.setAttribute("aria-pressed", p.textContent === f);
+  });
+}
+
+function slipCard(s){
+  const [c,label] = TIERS[s.tier];
+  return `<article class="card slip" style="--c:${c}">
+    <span class="badge">${label}</span>
+    <h2>${esc(s.name)} <span class="muted">${esc(s.range)}</span></h2>
+    <div class="row"><span class="big">${s.odds.toFixed(2)}</span><span class="muted">total odds, ${+s.games} matches</span></div>
+    ${Object.entries(s.codes).map(([book,code]) => `<div class="book">
+      <div class="row"><div><div class="muted">${book}</div><code>${esc(code)}</code></div>
+      <button class="copy" data-code="${esc(code)}" aria-label="Copy ${book} code">COPY</button></div>
+      <a class="load" data-book="${book}" href="${esc(L[book] || "#")}" target="_blank" rel="noopener sponsored">Load Slip Directly on ${book}</a>
+    </div>`).join("")}</article>`;
+}
+
+function renderRecord(){
+  const settled = CONFIG.results.filter(r => r.result !== "V");
+  const stat = list => {
+    const w = list.filter(r => r.result === "W").length;
+    return {pct: list.length ? Math.round(w / list.length * 100) + "%" : "–", note: `${w} won of ${list.length}`};
+  };
+  const main = settled.filter(r => r.tier !== "max");
+  const s = stat(main), x = stat(settled.filter(r => r.tier === "max"));
+  let n = 0;
+  while (n < main.length && main[n].result === main[0].result) n++;
+  const streak = n ? `${n} ${main[0].result === "W" ? "win" : "loss"}${n > 1 ? (main[0].result === "W" ? "s" : "es") : ""} in a row` : "No results yet";
+  const banner = (c,title,v,extra) => `<div class="card slip" style="--c:${c}"><div class="muted">${title}</div><div class="big">${v.pct}</div><div class="muted">${v.note}<br>${extra}</div></div>`;
+  $("#record").innerHTML = `<div class="stats">
+    ${banner("var(--g)","Safe / Value win rate",s,streak)}
+    ${banner("var(--a)","Max 100-odds hit rate",x,"Tracked separately")}</div>
+    <h2>Recent settled results</h2>` +
+    CONFIG.results.map(r => {
+      const [cls,word] = {W:["win","WIN"],L:["loss","LOSS"],V:["void","VOID"]}[r.result];
+      return `<div class="card row"><div><b>${esc(r.name)}</b><div class="muted">${esc(r.date)}, ${r.odds.toFixed(2)} odds</div></div><span class="badge ${cls}">${word}</span></div>`;
+    }).join("");
+}
+
+let timer;
+function toast(msg){
+  const t = $("#toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(timer); timer = setTimeout(() => t.classList.remove("show"), 1800);
+}
+async function copy(text){
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) {
+    const a = document.createElement("textarea");
+    a.value = text; document.body.appendChild(a); a.select();
+    const ok = document.execCommand("copy"); a.remove();
+    if (!ok) return toast("Press and hold the code to copy");
+  }
+  toast("Code Copied!");
+}
+
+$("#brand").textContent = CONFIG.brand;
+$("#date").textContent = CONFIG.date;
+$("#demo").hidden = !CONFIG.demo;
+$("#hero").href = L.telegram;
+const tabs = [["picks","AI Picks"],["codes","Booking Codes"],["record","Track Record"]]
+  .map(([id,n]) => `<button class="tab" data-tab="${id}">${n}</button>`).join("");
+$(".tabs").innerHTML = $("nav div").innerHTML = tabs;
+$("#pills").innerHTML = Object.keys(FILTERS).map(f => `<button class="pill">${f}</button>`).join("");
+$("#codes").innerHTML = CONFIG.slips.map(slipCard).join("") +
+  `<a class="card vip" href="${esc(L.vip)}" target="_blank" rel="noopener"><h2>Unlock Full VIP Lower-League Slips</h2><span class="muted">Paid access. Message us on Telegram. Wins are not guaranteed.</span></a>`;
+renderRecord();
+
+function openTab(id){
+  ["picks","codes","record"].forEach(s => $("#" + s).hidden = s !== id);
+  document.querySelectorAll(".tab").forEach(b => {
+    b.classList.toggle("on", b.dataset.tab === id);
+    b.setAttribute("aria-pressed", b.dataset.tab === id);
+  });
+}
+document.addEventListener("click", e => {
+  const el = e.target.closest("button, a");
+  if (!el) return;
+  if (el.dataset.tab) { openTab(el.dataset.tab); scrollTo(0,0); }
+  else if (el.classList.contains("pill")) showMatches(el.textContent);
+  else if (el.dataset.code) copy(el.dataset.code);
+  else if (el.dataset.book && !L[el.dataset.book]) { e.preventDefault(); toast("Link not added yet"); }
+});
+openTab("picks");
+showMatches("All");
+</script>
+</body>
+</html>
